@@ -1,0 +1,114 @@
+/* Variables de color y estilo */
+:root {
+  --primary: #ff4fa3;
+  --secondary: #7c4dff;
+  --accent: #ffd166;
+  --dark: #2a1b3d;
+  --text: #333333;
+  --light: #fff9fc;
+  --white: #ffffff;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  --radius: 18px;
+  --transition: all 0.3s ease;
+}
+
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Contenedor principal */
+.thanks-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  padding: 2rem;
+}
+
+/* Caja de agradecimiento */
+.thanks-box {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  padding: 3rem 2rem;
+  max-width: 500px;
+  width: 100%;
+  animation: fadeInUp 0.8s ease;
+}
+
+/* Logo */
+.thanks-logo {
+  width: 100px;
+  margin-bottom: 1rem;
+}
+
+/* Etiqueta superior */
+.section-tag {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--dark);
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Título */
+.thanks-box h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 1rem;
+}
+
+/* Texto */
+.thanks-box p {
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.btn-primary:hover {
+  background: var(--secondary);
+  transform: translateY(-3px);
+}
+
+/* Animación */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
