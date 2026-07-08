@@ -355,15 +355,9 @@
           </div>
         </div>
 
-        <form
-          class="contact-form"
-          name="contacto"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field">
-          
-          <input type="hidden" name="form-name" value="contacto">
-
+        <form name="clientes" method="POST" data-netlify="true" action="/gracias.html">
+    <!-- Este input oculto es obligatorio y debe coincidir con el atributo name del form -->
+    <input type="hidden" name="form-name" value="clientes" />
           <p class="hidden">
             <label>No llenar esto si eres humano: <input name="bot-field"></label>
           </p>
